@@ -48,12 +48,6 @@ p, ul, dl { margin: 0 0 1rem; }
 a { color: var(--accent); }
 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .meta { color: var(--muted); margin-top: 0; }
-.placeholder {
-  background: #ffe9a8;
-  color: #2b211b;
-  padding: 0 0.25rem;
-  font-weight: 600;
-}
 footer {
   margin-top: 3rem;
   padding-top: 1rem;
